@@ -6,7 +6,7 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Download BIN](watchfaces/royal-chronograph-v3.bin) · [Installation guide](installation.html)
 
-V3 physical hardware testing pending. V2 was reported installed on D398 firmware 1.0.0.73. Preview readings are illustrative.
+Royal Chronoish V3 was tested on a real CMF Watch Pro 2 by its creator before publication. Preview readings are illustrative.
 
 ## Website
 The gallery is in index.html. Enable GitHub Pages from main / root in repository Settings to publish it.
