@@ -1,6 +1,24 @@
 # CMF Watch Pro 2 Watch Faces
 Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
+## Saffron Meridian
+![Actual preview](previews/saffron-meridian.png)
+
+Warm porcelain, saffron minute marks and crisp serif numerals, with a forest-green row for daily stats. Live 24-hour time, weekday and date, battery, steps, and heart rate.
+
+[Apply on Watch via FMC](https://fmc.tools/market/ncio5am7jfpjnwk) · [Download BIN](watchfaces/saffron-meridian.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
+## Noctilux Grid
+![Actual preview](previews/noctilux-grid.png)
+
+Midnight black and mint, with oversized angular numerals, an engraved minute track and dedicated health and activity readouts. Live 24-hour time, weekday and date, battery, steps, and heart rate.
+
+[Apply on Watch via FMC](https://fmc.tools/market/h8lkbgei8l5wzyx) · [Download BIN](watchfaces/noctilux-grid.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
 ## Royal Chronograph V3
 ![Actual preview](previews/royal-chronograph-v3.png)
 
