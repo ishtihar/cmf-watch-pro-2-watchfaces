@@ -1,6 +1,28 @@
 # CMF Watch Pro 2 Watch Faces
 Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
+## Harbor Slate
+![Actual preview](previews/harbor-slate.png)
+
+A navy chart-inspired dial with ivory and aqua hands, a single amber pivot and four recessed readouts.
+
+Analog hour & minute hands · Weekday & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/frjw5sdyfo01pst) · [Download BIN](watchfaces/harbor-slate.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
+## Phosphor 84
+![Actual preview](previews/phosphor-84.png)
+
+An amber seven-segment display with a copper edge, a recessed calendar strip and three separate daily readouts.
+
+24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/5v9bkaqq34a5dh9) · [Download BIN](watchfaces/phosphor-84.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
 ## Saffron Meridian
 ![Actual preview](previews/saffron-meridian.png)
 
@@ -22,7 +44,7 @@ Software-validated for Watch Pro 2. Not tested on a physical watch. Preview read
 ## Royal Chronograph V3
 ![Actual preview](previews/royal-chronograph-v3.png)
 
-[Download BIN](watchfaces/royal-chronograph-v3.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/n5qnf0i3bz0q8z9) · [Download BIN](watchfaces/royal-chronograph-v3.bin) · [Installation guide](installation.html)
 
 Royal Chronoish V3 was tested on a real CMF Watch Pro 2 by its creator before publication. Preview readings are illustrative.
 
