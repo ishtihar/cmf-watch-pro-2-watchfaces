@@ -1,6 +1,28 @@
 # CMF Watch Pro 2 Watch Faces
 Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
+## Malachite Pace
+![Actual preview](previews/malachite-pace.png)
+
+Slanted ice-white and mint numerals, a complete calendar strip, and a low-glare stone-pattern dial.
+
+24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/qscdw9076h2r1oj) · [Download BIN](watchfaces/malachite-pace.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
+## Ivory Comet
+![Actual preview](previews/ivory-comet.png)
+
+An opaline dial with etched comet arcs, ink-blue and burgundy hands, and small inset windows.
+
+Analog hour & minute hands · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/x9f7fihjwufuruy) · [Download BIN](watchfaces/ivory-comet.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
 ## Harbor Slate
 ![Actual preview](previews/harbor-slate.png)
 
