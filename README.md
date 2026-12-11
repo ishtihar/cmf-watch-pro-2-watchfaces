@@ -1,6 +1,28 @@
 # CMF Watch Pro 2 Watch Faces
 Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
+## Signal Hour
+![Actual preview](previews/signal-hour.png)
+
+Four bone-white split-flap tiles, coral signal accents, and a ticket-shaped calendar on a deep aubergine dial.
+
+24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/lqnfrz1wr91kmpv) · [Download BIN](watchfaces/signal-hour.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
+## Cobalt Sector
+![Actual preview](previews/cobalt-sector.png)
+
+An ice-white hour hand and amber minute hand sweep a segmented cobalt track, with a separate calendar and data strip.
+
+Analog hour & minute hands · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/e6l4i383kuew4ic) · [Download BIN](watchfaces/cobalt-sector.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
+
 ## Malachite Pace
 ![Actual preview](previews/malachite-pace.png)
 
