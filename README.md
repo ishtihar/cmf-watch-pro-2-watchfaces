@@ -1,6 +1,28 @@
 # CMF Watch Pro 2 Watch Faces
 Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
+## Porcelain Ledger
+![Actual preview](previews/porcelain-ledger.png)
+
+A clean editorial watch face with oversized, stacked ink numerals on cool porcelain. An ultramarine sidebar organizes the live weekday, date, month, steps, battery percentage, and heart rate. Thin rules and generous spacing keep the 24-hour clock easy to read.
+
+24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/02cdw5ez53t96th) · [Download BIN](watchfaces/porcelain-ledger.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
+## Juniper Atlas
+![Actual preview](previews/juniper-atlas.png)
+
+A deep-forest field dial with engraved topographic contours, champagne numerals, a broad gold-tone hour hand, and a slim jade minute hand. A side calendar and compact battery, steps, and pulse readouts keep everyday data visible without crowding the dial.
+
+Analog hour & minute hands · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/to6nn4iiqd14sa3) · [Download BIN](watchfaces/juniper-atlas.bin) · [Installation guide](installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
 ## Signal Hour
 ![Actual preview](previews/signal-hour.png)
 
