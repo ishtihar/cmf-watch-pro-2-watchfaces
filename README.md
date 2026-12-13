@@ -1,6 +1,30 @@
 # CMF Watch Pro 2 Watch Faces
 Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
+[Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
+
+## Copper Nocturne
+![Actual preview](previews/copper-nocturne.png)
+
+A plum dress dial with a fine rosette engraving, copper Roman quarter markers, a warm hour blade, and a slender lavender minute hand. The upper calendar window and lower battery, steps, and pulse strip keep the center clear.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/daqj0622mj3ww3m) · [BIN file on GitHub](watchfaces/copper-nocturne.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
+## Volt Relay
+![Actual preview](previews/volt-relay.png)
+
+A track-inspired digital dial with oversized white and lime 24-hour digits, a compact calendar strip, and dedicated readouts for steps, pulse, and battery. The dark graphite background and high-contrast type make the clock easy to scan.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/nuqis9m4urs4b8t) · [BIN file on GitHub](watchfaces/volt-relay.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
 ## Porcelain Ledger
 ![Actual preview](previews/porcelain-ledger.png)
 
@@ -8,7 +32,7 @@ A clean editorial watch face with oversized, stacked ink numerals on cool porcel
 
 24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/02cdw5ez53t96th) · [Download BIN](watchfaces/porcelain-ledger.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/02cdw5ez53t96th) · [BIN file on GitHub](watchfaces/porcelain-ledger.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
 
@@ -19,7 +43,7 @@ A deep-forest field dial with engraved topographic contours, champagne numerals,
 
 Analog hour & minute hands · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/to6nn4iiqd14sa3) · [Download BIN](watchfaces/juniper-atlas.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/to6nn4iiqd14sa3) · [BIN file on GitHub](watchfaces/juniper-atlas.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
 
@@ -30,7 +54,7 @@ Four bone-white split-flap tiles, coral signal accents, and a ticket-shaped cale
 
 24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/lqnfrz1wr91kmpv) · [Download BIN](watchfaces/signal-hour.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/lqnfrz1wr91kmpv) · [BIN file on GitHub](watchfaces/signal-hour.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -41,7 +65,7 @@ An ice-white hour hand and amber minute hand sweep a segmented cobalt track, wit
 
 Analog hour & minute hands · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/e6l4i383kuew4ic) · [Download BIN](watchfaces/cobalt-sector.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/e6l4i383kuew4ic) · [BIN file on GitHub](watchfaces/cobalt-sector.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -52,7 +76,7 @@ Slanted ice-white and mint numerals, a complete calendar strip, and a low-glare 
 
 24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/qscdw9076h2r1oj) · [Download BIN](watchfaces/malachite-pace.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/qscdw9076h2r1oj) · [BIN file on GitHub](watchfaces/malachite-pace.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -63,7 +87,7 @@ An opaline dial with etched comet arcs, ink-blue and burgundy hands, and small i
 
 Analog hour & minute hands · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/x9f7fihjwufuruy) · [Download BIN](watchfaces/ivory-comet.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/x9f7fihjwufuruy) · [BIN file on GitHub](watchfaces/ivory-comet.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -74,7 +98,7 @@ A navy chart-inspired dial with ivory and aqua hands, a single amber pivot and f
 
 Analog hour & minute hands · Weekday & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/frjw5sdyfo01pst) · [Download BIN](watchfaces/harbor-slate.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/frjw5sdyfo01pst) · [BIN file on GitHub](watchfaces/harbor-slate.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -85,7 +109,7 @@ An amber seven-segment display with a copper edge, a recessed calendar strip and
 
 24-hour time · Weekday, month & date · Battery · Steps · Heart rate · 466 × 466.
 
-[Apply on Watch via FMC](https://fmc.tools/market/5v9bkaqq34a5dh9) · [Download BIN](watchfaces/phosphor-84.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/5v9bkaqq34a5dh9) · [BIN file on GitHub](watchfaces/phosphor-84.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -94,7 +118,7 @@ Software-validated for Watch Pro 2. Not tested on a physical watch. Preview read
 
 Warm porcelain, saffron minute marks and crisp serif numerals, with a forest-green row for daily stats. Live 24-hour time, weekday and date, battery, steps, and heart rate.
 
-[Apply on Watch via FMC](https://fmc.tools/market/ncio5am7jfpjnwk) · [Download BIN](watchfaces/saffron-meridian.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/ncio5am7jfpjnwk) · [BIN file on GitHub](watchfaces/saffron-meridian.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
@@ -103,19 +127,19 @@ Software-validated for Watch Pro 2. Not tested on a physical watch. Preview read
 
 Midnight black and mint, with oversized angular numerals, an engraved minute track and dedicated health and activity readouts. Live 24-hour time, weekday and date, battery, steps, and heart rate.
 
-[Apply on Watch via FMC](https://fmc.tools/market/h8lkbgei8l5wzyx) · [Download BIN](watchfaces/noctilux-grid.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/h8lkbgei8l5wzyx) · [BIN file on GitHub](watchfaces/noctilux-grid.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Software-validated for Watch Pro 2. Not tested on a physical watch. Preview readings are simulated.
 
-## Royal Chronograph V3
+## Royal Chronoish V3
 ![Actual preview](previews/royal-chronograph-v3.png)
 
-[Apply on Watch via FMC](https://fmc.tools/market/n5qnf0i3bz0q8z9) · [Download BIN](watchfaces/royal-chronograph-v3.bin) · [Installation guide](installation.html)
+[Apply on Watch via FMC](https://fmc.tools/market/n5qnf0i3bz0q8z9) · [BIN file on GitHub](watchfaces/royal-chronograph-v3.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
 
 Royal Chronoish V3 was tested on a real CMF Watch Pro 2 by its creator before publication. Preview readings are illustrative.
 
 ## Website
-The gallery is in index.html. Enable GitHub Pages from main / root in repository Settings to publish it.
+[Open the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) to download a BIN or apply a face through FMC. The face sections above link to the corresponding source files in this repository.
 
 ## Disclaimer
 Unofficial independent project, not affiliated with Nothing, CMF or FMC. Installation at your own risk. Brand names describe compatibility only. Third-party trademarks belong to their respective owners.
