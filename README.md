@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Terra Interval
+![Actual preview](previews/terra-interval.png)
+
+A sand-toned hour hand and a vermilion minute needle cross a rounded-square instrument dial, with a circular outer index and separate readouts.
+
+Analog time · Weekday/date/month · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/h320uziu5xn6hph) · [BIN file on GitHub](watchfaces/terra-interval.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
+## Glacier Byte
+![Actual preview](previews/glacier-byte.png)
+
+Oversized ice-blue 24-hour digits sit on two offset rows over a dark petrol display, with a separate diagnostics column and calendar strip.
+
+24-hour time · Weekday/date/month · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/ymecrwj80jrz4ue) · [BIN file on GitHub](watchfaces/glacier-byte.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
 ## Copper Nocturne
 ![Actual preview](previews/copper-nocturne.png)
 
