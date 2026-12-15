@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Oxblood Cameo
+![Actual preview](previews/oxblood-cameo.png)
+
+A deep oxblood dial with interlaced engraving, ivory serif numerals, a rose-gold hour hand and an ivory minute hand. The calendar window sits at twelve.
+
+Analog time · Weekday and date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/tzu5dq0ximhoq31) · [BIN file on GitHub](watchfaces/oxblood-cameo.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
+## Violet Transit
+![Actual preview](previews/violet-transit.png)
+
+A wide 24-hour clock on an ink-black dial, with a violet calendar rail and three clearly separated readings below.
+
+24-hour time · Weekday and date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/pppn0ttcqhvxi8c) · [BIN file on GitHub](watchfaces/violet-transit.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
 ## Terra Interval
 ![Actual preview](previews/terra-interval.png)
 
