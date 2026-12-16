@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Tidal Prism
+![Actual preview](previews/tidal-prism.png)
+
+A deep-teal dial with engraved wave contours and contrasting amber and mint-white hands. A pale calendar sits above live pulse, battery and steps.
+
+Analog time · Weekday and date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/cbu4y82jn55tred) · [BIN file on GitHub](watchfaces/tidal-prism.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
+## Indigo Press
+![Actual preview](previews/indigo-press.png)
+
+Offset indigo and cream blocks put the hour and minute first, with a slim calendar line and live metrics tucked around them.
+
+24-hour time · Weekday and date · Battery · Steps · Heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/d29rgbp4brejb2u) · [BIN file on GitHub](watchfaces/indigo-press.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
 ## Oxblood Cameo
 ![Actual preview](previews/oxblood-cameo.png)
 
