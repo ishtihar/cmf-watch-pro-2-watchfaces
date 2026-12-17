@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Kiln Marker
+![Actual preview](previews/kiln-marker.png)
+
+Kiln Marker sets a warm ceramic clock face high in a charcoal case, with a rust-red hour pointer, an ink-black minute hand and bold quarter numerals. A calendar bar and three lower windows show weekday, date, pulse, steps and battery without competing with the dial.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/x0f4wixdvt5ruos) · [BIN file on GitHub](watchfaces/kiln-marker.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
+## Poppy Arcade
+![Actual preview](previews/poppy-arcade.png)
+
+Poppy Arcade takes its cue from vintage arcade cabinets, with a poppy-red hour display and a smaller cream-on-dark minute display. Thin pinball-lane curves frame live date, steps, pulse and battery without getting in the way of the time.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/71ibbxv86d6q16d) · [BIN file on GitHub](watchfaces/poppy-arcade.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Not tested on a physical watch. Preview uses sample readings.
+
 ## Tidal Prism
 ![Actual preview](previews/tidal-prism.png)
 
