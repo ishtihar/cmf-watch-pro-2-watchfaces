@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Basalt Axis
+![Actual preview](previews/basalt-axis.png)
+
+Basalt Axis sets a dark analog dial to the left of a vertical calendar and status rail. The bronze hour hand and ice-white minute hand stand apart against a bead-blasted charcoal face. The side rail displays weekday, date, pulse, steps and battery.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/gujv173kr51o4es) · [BIN file on GitHub](watchfaces/basalt-axis.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Cinder Reel
+![Actual preview](previews/cinder-reel.png)
+
+Cinder Reel frames a bold 24-hour clock between old-film sprocket marks. An original mountain sunrise sits above the time, with live calendar, battery, steps and heart rate below.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/cpwtrua2rd4nv79) · [BIN file on GitHub](watchfaces/cinder-reel.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Kiln Marker
 ![Actual preview](previews/kiln-marker.png)
 
