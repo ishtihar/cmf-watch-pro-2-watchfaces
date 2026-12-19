@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Claret Folio
+![Actual preview](previews/claret-folio.png)
+
+Claret Folio pairs a warm ivory enamel-style dial with a tall serif 12, a wine-red hour hand and a brushed gold-tone minute hand. A claret panel puts pulse, steps and battery beneath the dial, with a separate live weekday, date and month strip.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/2ci00qh1e8a0erl) · [BIN file on GitHub](watchfaces/claret-folio.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Pelagic Trace
+![Actual preview](previews/pelagic-trace.png)
+
+Pelagic Trace borrows its fine contours and mint accents from ocean depth charts. A bold 24-hour clock sits between the live calendar and separate readouts for steps, heart rate and battery.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/el8lynsulqzlu14) · [BIN file on GitHub](watchfaces/pelagic-trace.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Basalt Axis
 ![Actual preview](previews/basalt-axis.png)
 
