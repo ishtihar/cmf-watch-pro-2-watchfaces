@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Azimuth Brass
+![Actual preview](previews/azimuth-brass.png)
+
+Azimuth Brass pairs an instrument-style chapter ring and warm brass markers with a brushed midnight-blue dial and a slim ice-blue minute hand. The upper calendar and three lower windows keep weekday, date, month, pulse, steps and battery clear of the hands.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/ej3dhztknqm57hs) · [BIN file on GitHub](watchfaces/azimuth-brass.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Ochre Register
+![Actual preview](previews/ochre-register.png)
+
+Ochre Register takes its cues from industrial gauges: ivory hours, ochre minutes and a calibrated scale beneath the clock. A separate calendar plate and three live readouts keep weekday, date, battery, steps and heart rate easy to scan.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/2j5ctclra6rf8sd) · [BIN file on GitHub](watchfaces/ochre-register.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Claret Folio
 ![Actual preview](previews/claret-folio.png)
 
