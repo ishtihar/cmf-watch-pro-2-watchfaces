@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Olivine Survey
+![Actual preview](previews/olivine-survey.png)
+
+Olivine Survey sets a faceted olive dial into a warm limestone surround, with a copper-toned hour hand and a pale minute hand. Sparse 12 and 6 markers keep the dial clear, while recessed windows show the calendar, pulse, steps and battery.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/dn8r4h71km0lpcp) · [BIN file on GitHub](watchfaces/olivine-survey.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Velvet Edition
+![Actual preview](previews/velvet-edition.png)
+
+Velvet Edition sets staggered ivory and blush digits on layered garnet panels, like a late edition fresh off the press. A slim calendar tab and a quiet lower strip show the live weekday, date, steps, heart rate and battery.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/qpuvzj2zu6435u5) · [BIN file on GitHub](watchfaces/velvet-edition.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Azimuth Brass
 ![Actual preview](previews/azimuth-brass.png)
 
