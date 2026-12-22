@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Vesper Atrium
+![Actual preview](previews/vesper-atrium.png)
+
+Vesper Atrium frames a wine-plum analog dial with stepped Art Deco arches, ivory quarter numerals and warm apricot details. The upper windows show pulse, steps and battery; the recessed lower calendar shows weekday, date and month.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/rqgv7gyi8rkyruq) · [BIN file on GitHub](watchfaces/vesper-atrium.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Ember Console
+![Actual preview](previews/ember-console.png)
+
+Ember Console puts a high-contrast 24-hour clock in two aligned panels: ivory hours on charcoal and dark minutes on signal red. A slim calendar rail and three separate readouts keep weekday, date, month, steps, heart rate and battery in view.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/m01otllh6w437vc) · [BIN file on GitHub](watchfaces/ember-console.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Olivine Survey
 ![Actual preview](previews/olivine-survey.png)
 
