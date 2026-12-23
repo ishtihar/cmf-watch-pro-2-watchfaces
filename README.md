@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Patina Vault
+![Actual preview](previews/patina-vault.png)
+
+Patina Vault pairs a segmented pale-mint minute track with a charcoal green dial, bevelled copper hour hand and luminous mint minute hand. The recessed readout shows live battery, steps and pulse, with weekday, date and month below.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/bpljlw6tqjth09t) · [BIN file on GitHub](watchfaces/patina-vault.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Polar Dispatch
+![Actual preview](previews/polar-dispatch.png)
+
+Polar Dispatch gives the 24-hour clock a diagonal read: frost-white hours at upper left and ice-cyan minutes at lower right. The opposite corners hold a live calendar and a three-line telemetry stack for steps, pulse and battery.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/7r1puuqvf13nqs4) · [BIN file on GitHub](watchfaces/polar-dispatch.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Vesper Atrium
 ![Actual preview](previews/vesper-atrium.png)
 
