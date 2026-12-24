@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Lapis Fen
+![Actual preview](previews/lapis-fen.png)
+
+Lapis Fen sets a midnight ultramarine dial beneath a free-flowing golden reed minute track, with sculpted warm ivory and champagne hands. The upper calendar, battery, steps and pulse are live.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/tn5szstez1wb7bj) · [BIN file on GitHub](watchfaces/lapis-fen.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Circuit Loom
+![Actual preview](previews/circuit-loom.png)
+
+Circuit Loom weaves etched copper traces through a midnight-navy instrument dial. A wide, high-contrast 24-hour clock sits beneath the live calendar, with three separate pulse, steps and battery readouts below.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/3kvkl04n80lz83n) · [BIN file on GitHub](watchfaces/circuit-loom.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Patina Vault
 ![Actual preview](previews/patina-vault.png)
 
