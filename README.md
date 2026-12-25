@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Maniyar Dots
+![Actual preview](previews/maniyar-dots.png)
+
+Maniyar Dots draws inspiration from Ballia’s Maniyar bindi-making craft with original jewel-toned lacquer dots on deep aubergine. The ivory and champagne hands, live calendar and restrained activity readouts keep the composition legible.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/3b1cdm0jwrsz4ko) · [BIN file on GitHub](watchfaces/maniyar-dots.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Snowline Gauge
+![Actual preview](previews/snowline-gauge.png)
+
+Snowline Gauge layers an offset, two-tier 24-hour clock in glacier ivory and deep charcoal over hand-drawn alpine contour lines. A compact calendar and three separate live pulse, steps and battery gauges keep the essentials in view.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/wgy4w8x5r8kvdy6) · [BIN file on GitHub](watchfaces/snowline-gauge.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Lapis Fen
 ![Actual preview](previews/lapis-fen.png)
 
