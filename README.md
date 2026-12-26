@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Sprint Vector
+![Actual preview](previews/sprint-vector.png)
+
+Sprint Vector pairs a wide, high-contrast 24-hour clock with an angled citrus minute panel and concentric track details. A clean calendar strip and separate live pulse, step and battery readouts keep daily essentials easy to scan.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/8k1xl1ryk3c6zmu) · [BIN file on GitHub](watchfaces/sprint-vector.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Arc Pavilion
+![Actual preview](previews/arc-pavilion.png)
+
+An asymmetrical architectural dial, with deep forest slate, fine concentric arch ribs, brushed-gold hour hand and crisp pale minute hand. The separate three-bay complication rail features live steps, pulse and battery while a lower calendar window displays weekday, date and month.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/obu2mmmr1lgv282) · [BIN file on GitHub](watchfaces/arc-pavilion.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Maniyar Dots
 ![Actual preview](previews/maniyar-dots.png)
 
