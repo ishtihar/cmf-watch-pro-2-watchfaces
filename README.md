@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Type District
+![Actual preview](previews/type-district.png)
+
+Type District treats the dial as an editorial grid: oversized stacked hour and minute numerals on warm ivory and lavender panels. The compact technical side rail displays live pulse, battery and steps, with a separate calendar band below. Original typography and graphics.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/kvpqhgqjczppt0b) · [BIN file on GitHub](watchfaces/type-district.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Celadon Crown
+![Actual preview](previews/celadon-crown.png)
+
+Celadon Crown combines a pale celadon ceramic-inspired outer ring with a centered maritime-blue enamel dial. Ivory hour and vermilion minute hands, a fine railway scale, a top calendar window and three lower live activity readouts make the design refined and legible.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/a8sktpqpkzviegd) · [BIN file on GitHub](watchfaces/celadon-crown.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Sprint Vector
 ![Actual preview](previews/sprint-vector.png)
 
