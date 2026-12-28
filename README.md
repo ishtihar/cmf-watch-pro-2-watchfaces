@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Amber Coupler
+![Actual preview](previews/amber-coupler.png)
+
+Amber Coupler pairs two angular instrument windows with large warm-white hour digits and amber minutes. The offset calendar and horizontal activity rail keep weekday, month, date, steps, pulse and battery visible without competing with the clock. Original typography and geometric artwork.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/qpum9trqfd9opec) · [BIN file on GitHub](watchfaces/amber-coupler.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Plum Forum
+![Actual preview](previews/plum-forum.png)
+
+Plum Forum evokes an architectural theatre, with a raised plum-toned analog dial, stepped relief accents and luminous ivory and copper hands. A calendar strip and three descending activity panels provide clear live readings without crossing the hands.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/chketkdgz30maiw) · [BIN file on GitHub](watchfaces/plum-forum.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Type District
 ![Actual preview](previews/type-district.png)
 
