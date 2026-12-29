@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Deco Marquee
+![Actual preview](previews/deco-marquee.png)
+
+Deco Marquee is inspired by early cinema signage: a hand-drawn geometric fan and stepped frame surround an uninterrupted wide ivory digital clock. The compact calendar sits above a two-tier activity panel with prominent steps and separate pulse and battery readings. Original geometry and typography.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/eiff4olpq3kdrxa) · [BIN file on GitHub](watchfaces/deco-marquee.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Onyx Vertex
+![Actual preview](previews/onyx-vertex.png)
+
+Onyx Vertex combines a sharply faceted ink-black octagonal dial with a silver-slate surround and crisp ivory and vermilion hands. The unusual side-mounted activity panels and low-format live calendar keep the central analog time prominent.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/637qpllc6jb2fft) · [BIN file on GitHub](watchfaces/onyx-vertex.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Amber Coupler
 ![Actual preview](previews/amber-coupler.png)
 
