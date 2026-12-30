@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Prism Junction
+![Actual preview](previews/prism-junction.png)
+
+Prism Junction divides the clock into offset mint and amber color blocks, interlocked along a diagonal seam. The bold ink numerals contrast with a midnight surround, with separate live calendar and three-cell activity strip. Original artwork and typography.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/nxf19hrlbhhppjg) · [BIN file on GitHub](watchfaces/prism-junction.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Tangent Crest
+![Actual preview](previews/tangent-crest.png)
+
+Tangent Crest pairs a deep teal instrument dial with a diagonal machined-metal crest, a fine circular scale and crisp ivory and vermilion hands. Four separately framed complications keep live calendar and activity readings outside the hand sweep.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/vnqzhkrnkk9qg05) · [BIN file on GitHub](watchfaces/tangent-crest.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Deco Marquee
 ![Actual preview](previews/deco-marquee.png)
 
