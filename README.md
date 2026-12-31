@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Midnight Gate
+![Actual preview](previews/midnight-gate.png)
+
+A machined-titanium inspired digital instrument, featuring a broad recessed midnight aperture, bold ivory 24-hour digits and vermilion punctuation. A separate calendar rail and three activity wells keep readings clear at a glance. Original geometric artwork and licensed open-source typography.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/rxkmzhgkbcn0r9h) · [BIN file on GitHub](watchfaces/midnight-gate.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Meridian Gala
+![Actual preview](previews/meridian-gala.png)
+
+Meridian Gala frames an original fluted sunburst and hand-drawn fan arches in aubergine enamel and rose copper. Crisp ivory and vermilion hands, Roman quarter markers, a calendar triptych and three separate activity windows complete a festive dress dial.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/p0h5228zw27nxmk) · [BIN file on GitHub](watchfaces/meridian-gala.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Prism Junction
 ![Actual preview](previews/prism-junction.png)
 
