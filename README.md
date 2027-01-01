@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Quartz Quay
+![Actual preview](previews/quartz-quay.png)
+
+Quartz Quay draws on maritime architectural terraces and ivory ceramic instrument dials, with a raised blue clock surround, navy and copper hands and a separate lower calendar and activity ticket. Original geometry, highly legible analog time and balanced live readings.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/e8z98s2pmwrjvv0) · [BIN file on GitHub](watchfaces/quartz-quay.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Dawn Ledger
+![Actual preview](previews/dawn-ledger.png)
+
+An original sunrise-inspired digital ledger with warm paper and deep teal, oversized stacked 24-hour numerals, engraved sunrise ornament and a vertical calendar/activity rail. An isolated battery readout keeps the dial uncluttered.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/s0xeyucajo14shk) · [BIN file on GitHub](watchfaces/dawn-ledger.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Midnight Gate
 ![Actual preview](previews/midnight-gate.png)
 
