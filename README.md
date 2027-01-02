@@ -3,6 +3,28 @@ Independent custom watch face collection for CMF Watch Pro 2 by ISHTIHAR.
 
 [Browse the live gallery](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/) for previews and one-tap BIN downloads. [Read the installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html).
 
+## Rally Chalk
+![Actual preview](previews/rally-chalk.png)
+
+Original retro rally timing-board design with contrasting cream and ink clock tiles, crisp oversized 24-hour numerals, bright vermilion accents and a separate calendar shelf. Lower power, pulse and steps windows keep readings clear.
+
+24-hour time, weekday, day of month, month, battery, steps, heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/7yyqyymj3hi4wdp) · [BIN file on GitHub](watchfaces/rally-chalk.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
+## Garnet Arcade
+![Actual preview](previews/garnet-arcade.png)
+
+Garnet Arcade combines a left-set burgundy lacquer dial, fine champagne markers, an original architectural fan surround, and contrasting blue and copper hands. A compact calendar and stacked activity compartments keep live information outside the hand sweep.
+
+Live analog hour and minute hands, weekday, day-of-month, month, battery percentage, steps and heart rate · 466 × 466.
+
+[Apply on Watch via FMC](https://fmc.tools/market/uzlwc5zi3ladjcp) · [BIN file on GitHub](watchfaces/garnet-arcade.bin) · [Installation guide](https://ishtihar.github.io/cmf-watch-pro-2-watchfaces/installation.html)
+
+Software-validated for Watch Pro 2. Physical testing not confirmed. Preview uses sample readings.
+
 ## Quartz Quay
 ![Actual preview](previews/quartz-quay.png)
 
